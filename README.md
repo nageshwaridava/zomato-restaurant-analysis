@@ -23,4 +23,4 @@ Python (Pandas, Matplotlib, Seaborn, SciPy), SQL (pandasql), Excel, Power BI
 5. Most ratings fall between 3.5 and 4.0
 
 ## Dashboard
-(Screenshot will be added here)
+![Dashboard](Screenshot%202026-11-30%20112250.png)
